@@ -1,1 +1,1 @@
-Welcome to the mycroft-precise wiki!
+Look on the sidebar to see various topics
